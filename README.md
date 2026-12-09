@@ -7,6 +7,8 @@ Evaluar el impacto de distintas estrategias de selección temporal de meses de e
 
 ## Diseño Experimental y Resultados (`202106`)
 
+En todos los experimentos los únicos parámetros que se modificaron fueron las semillas y los meses de entrenamiento, manteniendo los hiperparámetros proporcionados por el baseline de la cátedra.
+
 ### 1. Fase Exploratoria (1 semilla primigenia, 10 semillas finales)
 * **Ventanas móviles recientes (`ultimos_6` a `ultimos_24`):** Se evaluaron ventanas continuas de `6, 9, 12, 15, 18, 21 y 24 meses` hacia atrás desde `202104` frente al baseline completo (`28 meses = 496,70 M`).
   * **Resultado:** Ninguna ventana reciente superó el baseline (`443,6 M` con 6m hasta `494,4 M` con 24m), por lo que fueron descartadas sin pasar a multi-semilla.
